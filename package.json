@@ -30,7 +30,7 @@
     "framer-motion": "11.15.0",
     "gantt-task-react": "^0.3.9",
     "html-react-parser": "^5.2.1",
-    "i18next": "^24.2.2",
+    "i18next": "^26.3.4",
     "js-cookie": "^3.0.7",
     "lodash": "^4.18.1",
     "lucide-react": "^1.52.0",
@@ -107,6 +107,7 @@
     "vitest": "^4.1.12"
   },
   "overrides": {
+    "follow-redirects": "^1.16.2",
     "gantt-task-react": {
       "react": "19.0.0",
       "react-dom": "19.0.0"
